@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/cli",
-  "version": "0.3.0-beta.1",
+  "version": "0.3.0-beta.2",
   "description": "Operations CLI used by the hosted AbsoluteJS.ai platform and self-hosted Bun deployments: secrets, environment, and deploy verbs over AbsoluteJS packages.",
   "repository": {
     "type": "git",
@@ -14,7 +14,7 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "type": "module",
-  "license": "BSL-1.1",
+  "license": "BUSL-1.1",
   "author": "Alex Kahn",
   "bin": {
     "absolutejs": "./bin/absolutejs.js"
