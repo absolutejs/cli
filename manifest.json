@@ -1,0 +1,31 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/cli",
+    "category": "tooling",
+    "tagline": "Operate hosted and self-managed Bun deployments",
+    "description": "Operations CLI used by the hosted AbsoluteJS.ai platform and self-hosted Bun deployments: secrets, environment, and deploy verbs over AbsoluteJS packages.",
+    "docsUrl": "https://github.com/absolutejs/cli"
+  },
+  "discovery": {
+    "intents": ["operate hosted and self-managed Bun deployments"],
+    "keywords": ["tooling", "cli"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Run the absolutejs command from the project directory. Import @absolutejs/cli in application code."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": [],
+  "requires": {
+    "peers": [
+      {
+        "name": "bun-types",
+        "range": "^1.3.14"
+      }
+    ]
+  }
+}
