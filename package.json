@@ -97,7 +97,7 @@
     }
   },
   "devDependencies": {
-    "@absolutejs/changelog": "^0.10.0",
+    "@absolutejs/changelog": "^0.10.3",
     "@absolutejs/deploy": "^0.34.2",
     "@absolutejs/secrets": "^0.10.0",
     "@libsql/client": "^0.18.0",

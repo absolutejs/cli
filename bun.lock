@@ -8,7 +8,7 @@
         "@absolutejs/diagnostics": "^0.6.2",
       },
       "devDependencies": {
-        "@absolutejs/changelog": "^0.10.0",
+        "@absolutejs/changelog": "^0.10.3",
         "@absolutejs/deploy": "^0.34.2",
         "@absolutejs/secrets": "^0.10.0",
         "@libsql/client": "^0.18.0",
@@ -43,7 +43,7 @@
   "packages": {
     "@absolutejs/agency": ["@absolutejs/agency@0.8.0", "", { "dependencies": { "@absolutejs/manifest": "^0.10.0", "typebox": "^1.4.8" }, "peerDependencies": { "drizzle-orm": ">=1.0.0-rc.6 <2" } }, "sha512-NaIYBgw8+2C4X7/UDzJVhUo7VwGo1gLsCmGmSGtu75vqO3F7c+cIe0jsi5khElnpnkt5lJbhzjfVYYZ54dPXrw=="],
 
-    "@absolutejs/changelog": ["@absolutejs/changelog@0.10.0", "", { "dependencies": { "typescript": "^5.8.3" }, "bin": { "absolute-changelog": "dist/cli.js" } }, "sha512-B0IVqK1tMRAtshuj1dhAPOsiMfnq1ZuCoUNKVv2SxWMBCp2ce4PkkQUyQb1++G1Q7niyurzHGGT+UfuP+EQ0kA=="],
+    "@absolutejs/changelog": ["@absolutejs/changelog@0.10.3", "", { "dependencies": { "typescript": "^5.8.3" }, "bin": { "absolute-changelog": "dist/cli.js" } }, "sha512-gmDppNrcxGyyymcGBQ4odDmL3vYxGTlRposTprIe4T8fjJ+PHL6YGr0USeB21wdrYPCReC+DC2RfQU/eb2QMmQ=="],
 
     "@absolutejs/deploy": ["@absolutejs/deploy@0.34.2", "", { "dependencies": { "google-auth-library": "10.9.0" } }, "sha512-SQOEAGDA3qwyBOPj2b1pT7ehYNYasSLa77D9Ag2huOfWx4z7Ejg94gEkSHCq/FC7YfAWm5kjxEg6ObEKSEcxGQ=="],
 
