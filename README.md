@@ -230,6 +230,14 @@ absolutejs env push staging
 DB clients swap creds in place); `env push` propagates to the remote
 boxes and reloads the services.
 
+## Failures and exit codes
+
+Every command exits 0 on success, 1 when it fails (the error is printed as
+`error: …`), and 2 for a usage mistake such as a missing verb or flag. With
+`--json`, output stays machine-readable. The CLI records no health itself:
+the packages it drives (`@absolutejs/secrets`, the database tooling) record
+their own, and the platform reads the exit code.
+
 ## License
 
 BSL-1.1 with named carveout. Change date: 2030-05-31 (Apache 2.0).
