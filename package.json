@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/cli",
-  "version": "0.3.0-beta.4",
+  "version": "0.3.0-beta.5",
   "description": "Operations CLI used by the hosted AbsoluteJS.ai platform and self-hosted Bun deployments: secrets, environment, and deploy verbs over AbsoluteJS packages.",
   "repository": {
     "type": "git",
@@ -30,7 +30,8 @@
       "import": "./manifest.mjs",
       "default": "./manifest.mjs"
     },
-    "./manifest.json": "./manifest.json"
+    "./manifest.json": "./manifest.json",
+    "./diagnostics": "./diagnostics.mjs"
   },
   "publishConfig": {
     "access": "public"
@@ -43,7 +44,8 @@
     "dist",
     "manifest.json",
     "manifest.mjs",
-    "manifest.d.mts"
+    "manifest.d.mts",
+    "diagnostics.mjs"
   ],
   "scripts": {
     "build": "rm -rf dist && bun build src/index.ts src/cli.ts --outdir dist --root src --sourcemap --target=bun --external @absolutejs/diagnostics --external '@absolutejs/diagnostics/*' --external playwright --external drizzle-orm --external 'drizzle-orm/*' --external mssql --external @libsql/client && tsc --project tsconfig.build.json",
@@ -111,6 +113,8 @@
     "typescript": "^5.9.0"
   },
   "absolutejs": {
-    "manifestContract": 2
+    "manifestContract": 2,
+    "doctorContract": 1,
+    "doctorHostChecks": true
   }
 }
