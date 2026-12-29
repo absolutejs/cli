@@ -6,6 +6,19 @@
 			"changes": [
 				{
 					"kind": "added",
+					"summary": "Validate deployment stages, environment keys and secret broker wiring with Doctor.",
+					"symbols": [
+						"defineConfig"
+					]
+				}
+			],
+			"date": "2026-12-29",
+			"version": "0.3.0-beta.6"
+		},
+		{
+			"changes": [
+				{
+					"kind": "added",
 					"summary": "Ship offline cli diagnostics through the ./diagnostics export for Doctor 0.147.0 and later."
 				}
 			],
